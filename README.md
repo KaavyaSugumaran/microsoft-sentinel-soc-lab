@@ -14,9 +14,9 @@ This repository documents hands-on Microsoft Sentinel and Defender XDR detection
 - `/investigations` — Simulated SOC incident triage and response notes
 - `/screenshots` — Sanitized portal evidence and query outputs
 
-## Detections (In Progress)
+## Detections
 | Detection | Data Source | MITRE ATT&CK | Status |
 |---|---|---|---|
-| Brute-Force Logon Detection | SecurityEvent | T1110 | Upcoming |
-| Suspicious Entra ID Sign-In | SigninLogs | T1078 | Upcoming |
-| Encoded PowerShell Execution | DeviceProcessEvents / SecurityEvent | T1059.001 | Upcoming |
+| [Brute-Force Logon Detection](detections/brute-force-logon-detection.md) | SecurityEvent | T1110 | Completed |
+| [Suspicious Entra ID Sign-In](detections/suspicious-entra-id-signin.md) | SigninLogs | T1078 | Completed |
+| [Encoded PowerShell Execution](detections/encoded-powershell-execution.md) | DeviceProcessEvents | T1059.001 | Completed |
